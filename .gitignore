@@ -3,6 +3,8 @@ datasets/
 data/
 *.tar.gz
 
+Ex3/data_hw3/
+
 # Python
 __pycache__/
 *.pyc
