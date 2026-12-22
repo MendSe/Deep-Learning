@@ -4,7 +4,7 @@ data/
 *.tar.gz
 
 Ex3/data_hw3/
-
+Ex3/HW3_ID.ipynb
 # Python
 __pycache__/
 *.pyc
